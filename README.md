@@ -43,11 +43,13 @@ Built to keep improving
 
 
 💻 REQUIREMENTS
+
 • Mac: macOS 14 Sonoma or later, Apple Silicon
 • Windows: Windows 10 or 11, 64-bit
 
 
 ⬇️ DOWNLOAD
+
 Get the latest version here:
 https://github.com/zerobedstudio/spindle/releases/latest
 
@@ -63,6 +65,7 @@ https://ko-fi.com/zerobedstudio
 
 
 - CREDITS
+
 Made by Zero Bed Studio (0bd).
 Built on Wiimms ISO Tools (wit), nod/nodtool and NKit. Cover art from GameTDB.
 
