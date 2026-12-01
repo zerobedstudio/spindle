@@ -5,7 +5,7 @@ Convert Wii and GameCube games for your USB loader, Nintendont or Dolphin, all i
 Spindle is a free, simple disc-image converter for Mac and Windows. Drop in your games, pick a format and Spindle handles the rest. It restores NKit files, puts games straight onto your USB drive in the right folders, and shows you what's already there.
 
 
-- FEATURES
+FEATURES
 
 Convert between formats
 • Input: ISO, NKit ISO, RVZ, WBFS, WIA, GCZ and CISO, detected automatically
@@ -64,7 +64,7 @@ Spindle is free. If it saved you some time, you can buy me a coffee on Ko-fi. It
 https://ko-fi.com/zerobedstudio
 
 
-- CREDITS
+CREDITS
 
 Made by Zero Bed Studio (0bd).
 Built on Wiimms ISO Tools (wit), nod/nodtool and NKit. Cover art from GameTDB.
