@@ -57,6 +57,7 @@ First launch: Spindle isn't code-signed yet, so your computer will warn you the 
 
 
 ♥ SUPPORT
+
 Spindle is free. If it saved you some time, you can buy me a coffee on Ko-fi. It helps keep updates coming.
 https://ko-fi.com/zerobedstudio
 
